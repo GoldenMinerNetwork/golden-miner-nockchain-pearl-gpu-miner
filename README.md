@@ -12,6 +12,8 @@ You can obtain an address by using the [iris wallet](https://www.iriswallet.io/)
 
 We strongly advise against mining directly to an exchange address. Doing so may lead to various unexpected issues on the exchange's end. The recommended approach is to mine to an address you create yourself via the Iris Wallet, which ensures you maintain full ownership and control of your assets.
 
+***Please link your PRL address on our website promptly after you start mining to avoid payout issues.***
+
 ### Proxy
 ***If you have multiple machines, we strongly recommend using the [proxy](https://github.com/GoldenMinerNetwork/golden-miner-nockchain-gpu-miner/blob/main/proxy.md) software. It will effectively reduce your network requirements and help you achieve a more stable hashrate.***
 
