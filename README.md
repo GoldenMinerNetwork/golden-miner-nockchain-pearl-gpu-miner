@@ -119,7 +119,8 @@ Alternatively, you can directly use the following JSON configuration. Replace <y
 
 ### Reference Hashrate and Power
 
-The table below shows reference hashrate and GPU power limits for several GPUs. Performance may vary between the CUDA 12 and CUDA 13 builds. If your driver supports both versions, test both and use the version that performs best on your machine.
+The table below shows reference hashrates and power limits for several GPU models running v0.1.3. 
+Performance may vary between the CUDA 12 and CUDA 13 builds. If your driver supports both versions, test both and use the version that performs best on your machine.
 
 | GPU | Hashrate | Power | Driver CUDA |
 | :---: | :---: | :---: | :---: |
@@ -127,15 +128,19 @@ The table below shows reference hashrate and GPU power limits for several GPUs. 
 | H100 | 255.3 | 350 W | 13.0 |
 | A100 | 222.2 | 350 W | 13.2 |
 | RTX 5090 | 333.5 | 575 W | 13.0 |
+| RTX 5070 Ti | 178 | 250 W | 13.2 |
 | RTX 5060 | 72.1 | 155 W | 13.2 |
 | RTX 4090 | 290.9 | 450 W | 13.2 |
-| RTX 4070 Ti SUPER | 153.2 | 250 W | 13.1 |
+| RTX 4070 Ti SUPER | 169 | 300 W | 13.1 |
 | RTX 4070 Ti | 150.7 | 275 W | 13.1 |
 | RTX 4070 SUPER | 136 | 220 W | 13.1 |
 | RTX 4060 Ti | 78.6 | 125 W | 13.1 |
-| RTX 3070 | 62.7 | 150 W | 13.1 |
+| RTX 3080 Ti | 88 | 220 W | 13.1 |
+| RTX 3070 | 73 | 220 W | 13.1 |
 | RTX 3070 Laptop | 53.6 | 115 W | 13.1 |
+| RTX 3060 Ti | 61 | 200 W | 13.1 |
 | CMP 170hx | 143.7 | 200 W | 13.1 |
+| CMP 90hx | 68 | 200 W | 13.0 |
 | CMP 50hx | 66.6 | 180 W | 13.0 |
 | CMP 40hx | 44.4 | 135 W | 13.1 |
 | Tesla V100 | 38 | 300 W | 13.1 |
